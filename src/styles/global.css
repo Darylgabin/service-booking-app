@@ -1,0 +1,57 @@
+body, html {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #121212;
+  color: #f8f2f2;
+}
+
+.dark-theme {
+  background-color: #121212;
+  color: #18b349;
+}
+
+.header, .footer {
+  background-color: #1f1f1f;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.hero input {
+  padding: 0.8rem;
+  margin-top: 1rem;
+  width: 60%;
+  max-width: 400px;
+}
+
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.service-card {
+  background-color: #292929;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 140px;
+  text-align: center;
+}
+
+.testimonials, .how-it-works {
+  text-align: center;
+  margin: 2rem;
+}
+
+a {
+  color: #f8f6f6;
+  margin: 0 1rem;
+  text-decoration: none;
+}

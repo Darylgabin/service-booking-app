@@ -1,0 +1,49 @@
+.immigration-page, .country-page, .booking-page {
+  padding: 20px;
+  color: #fff;
+  background: linear-gradient(180deg,#0f1724,#071028);
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.country-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.country-card {
+  background: #111827;
+  padding: 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.4);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.immig-card {
+  background: #0b1220;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+.card-actions { margin-top: 10px; display:flex; gap:8px; }
+
+.btn { background:#1db954; color:#fff; padding:8px 10px; border:none; border-radius:6px; text-decoration:none; }
+.btn.ghost { background:transparent; border:1px solid #2b2b2b; color:#fff; }
+
+.booking-form input, .booking-form textarea {
+  width:100%; padding:10px; margin-bottom:10px; border-radius:6px; border:none; background:#0b1220; color:#fff;
+}
+
+.booking-form .payments button { margin-right:8px; padding:8px 12px; border-radius:6px; border:none; background:#ffb200; cursor:pointer; }
+.confirm-btn { background:#ff6b6b; padding:10px 14px; color:#fff; border:none; border-radius:6px; }

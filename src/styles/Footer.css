@@ -1,0 +1,17 @@
+.footer {
+  background: #2a5298;
+  color: rgb(4, 4, 4);
+  text-align: center;
+  padding: 20px;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 15px;
+  }
+}
